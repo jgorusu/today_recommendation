@@ -1,0 +1,10 @@
+[project]
+name = "stockwatchlistbriefing"
+version = "0.1.0"
+description = "Stock watchlist briefing using the Gemini Interactions API"
+requires-python = ">=3.12"
+dependencies = [
+    "google-genai>=3.5.0",
+    "python-dotenv>=1.0.0",
+    "yfinance>=1.8.0",
+]
